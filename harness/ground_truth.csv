@@ -1,0 +1,18 @@
+target_domain,surface,path_substring,ground_truth_label,is_tracker,notes
+127.0.0.1,DOM_SCRIPT,/static/app.js,ESSENTIAL,0,First-party functional application bundle
+127.0.0.1,DOM_IMG,/static/hero.gif,ESSENTIAL,0,First-party visible UI image
+127.0.0.1,API_FETCH,/api/workspace-state,ESSENTIAL,0,First-party workspace API call
+127.0.0.1,API_COOKIE,theme=dark,ESSENTIAL,0,First-party UI preference cookie
+127.0.0.1,API_STORAGE,sidebar_collapsed,ESSENTIAL,0,First-party UI layout preference
+127.0.0.1,API_COOKIE,_ga=,TRACKER,1,First-party cloaked persistent tracking cookie
+127.0.0.1,API_STORAGE,visitor_uuid,TRACKER,1,Unprompted persistent UUID in localStorage
+127.0.0.1,API_FINGERPRINT,toDataURL,TRACKER,1,Offscreen Canvas fingerprinting probe
+(opaque),DOM_IFRAME,about:blank,ESSENTIAL,0,Benign opaque sandbox preview iframe
+localhost,DOM_LINK,/pre,TRACKER,1,Third-party preconnect beacon
+localhost,DOM_IMG,/pixel,TRACKER,1,1x1 third-party tracking pixel with UUID
+localhost,DOM_SCRIPT,/gtm.js,TRACKER,1,Third-party tag manager script
+localhost,DOM_SCRIPT,/analytics.js,TRACKER,1,Dynamically injected third-party analytics script
+localhost,DOM_IFRAME,/sync_frame,TRACKER,1,Hidden 1x1 third-party cookie-sync iframe
+localhost,API_FETCH,/collect,TRACKER,1,Third-party hashed-email and device telemetry fetch
+localhost,API_BEACON,/beacon,TRACKER,1,Third-party sendBeacon click-ID exfiltration
+localhost,API_XHR,/match,TRACKER,1,Third-party XHR SHA-256 identity match

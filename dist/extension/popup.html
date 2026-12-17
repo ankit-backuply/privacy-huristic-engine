@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Heuristic Engine</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div>
+        <h1>PHE Guard</h1>
+        <p class="subtitle">Real-Time DOM &amp; API Compliance</p>
+      </div>
+      <label class="switch" title="Enable/Disable Engine">
+        <input type="checkbox" id="engine-enabled" checked />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <section class="panel">
+      <div class="row-label">Regulatory Mode</div>
+      <div class="segmented" role="group" aria-label="Regulatory Mode">
+        <button id="mode-gdpr" class="seg-btn active" type="button">GDPR (Opt-In)</button>
+        <button id="mode-ccpa" class="seg-btn" type="button">CCPA (Opt-Out)</button>
+      </div>
+      <p id="mode-hint" class="hint">GDPR Opt-In: Blocks scripts &amp; telemetry &gt;= 30 until ACCEPT_ALL.</p>
+
+      <div class="control-row">
+        <label for="consent-state">Consent State</label>
+        <select id="consent-state">
+          <option value="BASELINE">BASELINE (No Interaction)</option>
+          <option value="REJECT_ALL">REJECT_ALL (Opt-Out)</option>
+          <option value="ACCEPT_ALL">ACCEPT_ALL (Opt-In)</option>
+        </select>
+      </div>
+
+      <div class="control-row">
+        <label for="respect-gpc">Honor Global Privacy Control (GPC)</label>
+        <input type="checkbox" id="respect-gpc" checked />
+      </div>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat-card danger">
+        <div class="stat-val" id="stat-blocked">0</div>
+        <div class="stat-lbl">Blocked</div>
+      </div>
+      <div class="stat-card ok">
+        <div class="stat-val" id="stat-allowed">0</div>
+        <div class="stat-lbl">Allowed</div>
+      </div>
+      <div class="stat-card warn">
+        <div class="stat-val" id="stat-analytics">0</div>
+        <div class="stat-lbl">Analytics</div>
+      </div>
+      <div class="stat-card critical">
+        <div class="stat-val" id="stat-trackers">0</div>
+        <div class="stat-lbl">Trackers</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="row-label">Recent Interception Decisions</div>
+      <div id="log-list" class="log-list">
+        <div class="empty-state">No intercepted events recorded yet.</div>
+      </div>
+    </section>
+
+    <footer class="actions">
+      <button id="btn-export" class="btn-primary" type="button">Download Audit Log (JSON)</button>
+      <button id="btn-clear" class="btn-secondary" type="button">Clear</button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

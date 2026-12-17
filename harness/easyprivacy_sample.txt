@@ -1,0 +1,12 @@
+# Sample EasyPrivacy-style static domain/endpoint blocklist reference
+# Used by Module C (analyze.py) as the static-list baseline comparison.
+doubleclick.net
+googlesyndication.com
+google-analytics.com
+googletagmanager.com
+connect.facebook.net
+clarity.ms
+adservice.google.com
+snap.licdn.com
+bat.bing.com
+localhost

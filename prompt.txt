@@ -1,0 +1,60 @@
+You are a senior software architect, browser security engineer, and academic researcher. Help me design, scaffold, and implement an MCA research project titled:
+
+**"Automated Client-Side Privacy Compliance: A Real-Time DOM-Mutation Heuristic Engine for Detecting and Blocking Unauthorized Third-Party Trackers Under GDPR and CCPA"**
+
+### 1. Project Context & Research Goal
+Modern Consent Management Platforms (CMPs) record user preferences via cookie banners, while static blocklists (e.g., EasyPrivacy) struggle with dynamically injected, obfuscated, or newly deployed third-party scripts. This project aims to close the runtime enforcement gap by building a lightweight, client-side heuristic engine that intercepts, scores, and neutralizes unauthorized trackers in real time—without relying solely on static domain lists—and evaluating its accuracy, breakage rate, and performance overhead.
+
+### 2. Target Architecture (3 Modules)
+Design and generate clean, modular code for the following three components:
+
+#### Module A: Browser Extension / Client-Side Runtime Engine (TypeScript + Manifest V3)
+- **Interception Layer (`content_script.ts` & `injected_proxy.ts`):**
+  - High-priority `MutationObserver` running at `document_start` to intercept dynamically added `<script>`, `<iframe>`, `<img>` (1x1 tracking pixels), and `<link>` elements.
+  - Non-destructive API proxying (monkey-patching) for `document.cookie`, `window.fetch`, `XMLHttpRequest`, and `navigator.sendBeacon` to catch pre-consent data exfiltration.
+- **Heuristic Scoring Engine (`heuristic_engine.ts`):**
+  - Calculate a weighted real-time risk score (0–100) for every intercepted element or outbound request using:
+    1. *DOM/Attribute signals:* third-party origin mismatch, hidden 1x1 pixel dimensions, dynamic tag-manager injection patterns.
+    2. *Payload/URL signals:* presence of UUIDs, hashed emails (MD5/SHA-256 regex), cross-site tracking query params, or fingerprinting API calls (Canvas, WebGL, AudioContext).
+    3. *Storage signals:* unprompted writes to `localStorage`, `sessionStorage`, or persistent third-party cookies.
+  - Classify each script as `ESSENTIAL`, `ANALYTICS`, or `TRACKER` based on configurable thresholds.
+- **Policy & Consent State Engine (`policy_engine.ts`):**
+  - **GDPR Mode (Opt-In):** Block all non-essential scripts exceeding the risk threshold until explicit consent is granted.
+  - **CCPA/CPRA Mode (Opt-Out):** Allow baseline execution until an opt-out state or Global Privacy Control (`navigator.globalPrivacyControl`) signal is detected, then block outbound sharing to flagged third-party endpoints.
+- **Neutralization & Audit Logger (`logger.ts`):**
+  - Neutralize blocked `<script>` tags before execution (e.g., rewriting `type="javascript/blocked"` and preventing fetch/beacon dispatch).
+  - Store structured JSON decision logs (timestamp, origin, triggered heuristics, risk score, action taken, consent state) for popup display and automated export.
+- **Extension UI (`popup.html` / `popup.ts`):**
+  - Simple toggle for GDPR vs. CCPA mode, current consent state, live counter of blocked vs. allowed requests, and a "Download Audit Log (JSON)" button.
+
+#### Module B: Automated Evaluation Harness (Node.js + Playwright)
+- Write a headless Chromium script that loads the built extension and runs a controlled list of target URLs across **three consent states**:
+  1. `BASELINE` (no banner interaction)
+  2. `REJECT_ALL` (opt-out / reject consent)
+  3. `ACCEPT_ALL` (opt-in / accept consent)
+- For each run, capture:
+  - Extension audit logs (JSON).
+  - Full network traces (`.har` files) and cookies set.
+  - Core Web Vitals / performance metrics (`LCP`, `TBT`, script execution time, heap memory) with the extension **enabled** vs. **disabled**.
+
+#### Module C: Data Analysis & Benchmarking Script (Python + pandas + scikit-learn + matplotlib)
+- Compare our heuristic engine's decisions against a ground-truth reference (e.g., an EasyPrivacy domain list + manual label CSV).
+- Compute and plot:
+  - **Detection Metrics:** Precision, Recall, F1-Score, and Confusion Matrix.
+  - **False Positive Rate (Site Breakage):** Percentage of functional/first-party resources incorrectly flagged.
+  - **Compliance Leakage Rate:** Unauthorized requests or cookie writes occurring in the `BASELINE` and `REJECT_ALL` states.
+  - **Performance Overhead:** Side-by-side bar/box plots of LCP and TBT with vs. without the engine.
+
+### 3. Deliverables I Need From You
+Please proceed step-by-step and wait for my confirmation after each phase:
+1. **Phase 1:** Propose the exact repository folder structure, `manifest.json`, `package.json`, and the complete **Heuristic Scoring Matrix** (signals, detection logic, and point weights).
+2. **Phase 2:** Implement the core TypeScript files for Module A (`content_script.ts`, `injected_proxy.ts`, `heuristic_engine.ts`, `policy_engine.ts`).
+3. **Phase 3:** Build the Playwright evaluation harness (Module B) and sample target configuration.
+4. **Phase 4:** Build the Python analysis and plotting script (Module C) to generate thesis-ready charts and summary tables.
+
+### 4. Engineering Constraints
+- Use clean, well-typed TypeScript (no unnecessary external frameworks for the extension core to keep runtime overhead minimal).
+- Add inline comments explaining *why* each interception or heuristic works, suitable for referencing in an academic dissertation.
+- Handle edge cases gracefully (e.g., malformed URLs, same-site subdomains, opaque `about:blank` iframes, CSP restrictions).
+
+Start with **Phase 1**.

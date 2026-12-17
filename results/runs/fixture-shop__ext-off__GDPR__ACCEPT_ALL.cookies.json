@@ -1,0 +1,12 @@
+[
+  {
+    "name": "_ga",
+    "value": "GA1.2.550e8400-e29b-41d4-a716-446655440000",
+    "domain": "127.0.0.1",
+    "path": "/",
+    "expires": 1797594559.051288,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  }
+]

@@ -1,0 +1,230 @@
+{
+  "exportedAt": "2026-12-17T11:49:43.028Z",
+  "engine": "Privacy Heuristic Engine v1.0.0",
+  "stats": {
+    "total": 7,
+    "allowed": 7,
+    "blocked": 0,
+    "neutralized": 0,
+    "essential": 3,
+    "analytics": 2,
+    "tracker": 2
+  },
+  "metadata": {
+    "settings": {
+      "enabled": true,
+      "policy": {
+        "ccpaBlockThreshold": 45,
+        "consentState": "ACCEPT_ALL",
+        "gdprBlockThreshold": 30,
+        "mode": "CCPA",
+        "respectGpc": true
+      }
+    }
+  },
+  "entries": [
+    {
+      "actionTaken": "ALLOWED",
+      "category": "ESSENTIAL",
+      "consentState": "ACCEPT_ALL",
+      "gpcActive": false,
+      "id": "mxrhylhk-t0woh4",
+      "isThirdParty": false,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/news",
+      "reason": "CCPA (ACCEPT_ALL): No opt-out or GPC signal active; baseline execution permitted",
+      "regulatoryMode": "CCPA",
+      "riskScore": 0,
+      "signals": [],
+      "surface": "DOM_SCRIPT",
+      "targetDomain": "127.0.0.1",
+      "targetUrl": "http://127.0.0.1:39267/static/app.js",
+      "timestamp": "2026-12-17T11:49:41.576Z"
+    },
+    {
+      "actionTaken": "ALLOWED",
+      "category": "ESSENTIAL",
+      "consentState": "ACCEPT_ALL",
+      "gpcActive": false,
+      "id": "mxrhylhl-70p4bg",
+      "isThirdParty": false,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/news",
+      "reason": "CCPA (ACCEPT_ALL): No opt-out or GPC signal active; baseline execution permitted",
+      "regulatoryMode": "CCPA",
+      "riskScore": 0,
+      "signals": [],
+      "surface": "DOM_IFRAME",
+      "targetDomain": "about:",
+      "targetUrl": "about:blank",
+      "timestamp": "2026-12-17T11:49:41.577Z"
+    },
+    {
+      "actionTaken": "ALLOWED",
+      "category": "TRACKER",
+      "consentState": "ACCEPT_ALL",
+      "gpcActive": false,
+      "id": "mxrhylhs-g5txe1",
+      "isThirdParty": true,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/news",
+      "reason": "CCPA (ACCEPT_ALL): No opt-out or GPC signal active; baseline execution permitted",
+      "regulatoryMode": "CCPA",
+      "riskScore": 65,
+      "signals": [
+        {
+          "category": "DOM",
+          "evidence": "3P domain localhost",
+          "id": "DOM_THIRD_PARTY_ORIGIN",
+          "weight": 20
+        },
+        {
+          "category": "DOM",
+          "evidence": "Hidden 3P iframe 1x1",
+          "id": "DOM_HIDDEN_IFRAME",
+          "weight": 25
+        },
+        {
+          "category": "PAYLOAD",
+          "evidence": "UUID detected: 9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d",
+          "id": "URL_UUID_IDENTIFIER",
+          "weight": 20
+        }
+      ],
+      "surface": "DOM_IFRAME",
+      "targetDomain": "localhost",
+      "targetUrl": "http://localhost:36367/sync_frame?uid=9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d",
+      "timestamp": "2026-12-17T11:49:41.584Z"
+    },
+    {
+      "actionTaken": "ALLOWED",
+      "category": "ESSENTIAL",
+      "consentState": "ACCEPT_ALL",
+      "gpcActive": false,
+      "id": "mxrhylht-xtqgqk",
+      "isThirdParty": false,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/news",
+      "reason": "CCPA (ACCEPT_ALL): No opt-out or GPC signal active; baseline execution permitted",
+      "regulatoryMode": "CCPA",
+      "riskScore": 20,
+      "signals": [
+        {
+          "category": "DOM",
+          "evidence": "Dynamic inline loader pattern",
+          "id": "DOM_DYNAMIC_TAG_INJECTION",
+          "weight": 20
+        }
+      ],
+      "surface": "DOM_SCRIPT",
+      "targetDomain": "(inline)",
+      "targetUrl": "",
+      "timestamp": "2026-12-17T11:49:41.585Z"
+    },
+    {
+      "actionTaken": "ALLOWED",
+      "category": "ANALYTICS",
+      "consentState": "ACCEPT_ALL",
+      "gpcActive": false,
+      "id": "mxrhyli1-g19s4s",
+      "isThirdParty": false,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/news",
+      "reason": "CCPA (ACCEPT_ALL): No opt-out or GPC signal active; baseline execution permitted",
+      "regulatoryMode": "CCPA",
+      "riskScore": 30,
+      "signals": [
+        {
+          "category": "PAYLOAD",
+          "evidence": "Fingerprinting API invoked: HTMLCanvasElement.toDataURL",
+          "id": "API_FINGERPRINTING_CALL",
+          "weight": 30
+        }
+      ],
+      "surface": "API_FINGERPRINT",
+      "targetDomain": "127.0.0.1",
+      "targetUrl": "http://127.0.0.1:39267/news",
+      "timestamp": "2026-12-17T11:49:41.593Z"
+    },
+    {
+      "actionTaken": "ALLOWED",
+      "category": "TRACKER",
+      "consentState": "ACCEPT_ALL",
+      "gpcActive": false,
+      "id": "mxrhyli3-medg6m",
+      "isThirdParty": true,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/news",
+      "reason": "CCPA (ACCEPT_ALL): No opt-out or GPC signal active; baseline execution permitted",
+      "regulatoryMode": "CCPA",
+      "riskScore": 75,
+      "signals": [
+        {
+          "category": "DOM",
+          "evidence": "3P domain localhost",
+          "id": "DOM_THIRD_PARTY_ORIGIN",
+          "weight": 20
+        },
+        {
+          "category": "DOM",
+          "evidence": "Telemetry endpoint path: http://localhost:36367/match?sha256=2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+          "id": "DOM_PREFETCH_PING",
+          "weight": 15
+        },
+        {
+          "category": "PAYLOAD",
+          "evidence": "Keyed identity hash (64 hex chars)",
+          "id": "URL_HASHED_EMAIL",
+          "weight": 25
+        },
+        {
+          "category": "PAYLOAD",
+          "evidence": "3P POST telemetry exfiltration to localhost",
+          "id": "API_BEACON_OR_EXFIL_PAYLOAD",
+          "weight": 15
+        }
+      ],
+      "surface": "API_XHR",
+      "targetDomain": "localhost",
+      "targetUrl": "http://localhost:36367/match?sha256=2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      "timestamp": "2026-12-17T11:49:41.595Z"
+    },
+    {
+      "actionTaken": "ALLOWED",
+      "category": "ANALYTICS",
+      "consentState": "ACCEPT_ALL",
+      "gpcActive": false,
+      "id": "mxrhyli3-khzwrm",
+      "isThirdParty": true,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/news",
+      "reason": "CCPA (ACCEPT_ALL): No opt-out or GPC signal active; baseline execution permitted",
+      "regulatoryMode": "CCPA",
+      "riskScore": 55,
+      "signals": [
+        {
+          "category": "DOM",
+          "evidence": "3P domain localhost",
+          "id": "DOM_THIRD_PARTY_ORIGIN",
+          "weight": 20
+        },
+        {
+          "category": "DOM",
+          "evidence": "Tag/tracker loader URL: http://localhost:36367/analytics.js",
+          "id": "DOM_DYNAMIC_TAG_INJECTION",
+          "weight": 20
+        },
+        {
+          "category": "DOM",
+          "evidence": "Telemetry endpoint path: http://localhost:36367/analytics.js",
+          "id": "DOM_PREFETCH_PING",
+          "weight": 15
+        }
+      ],
+      "surface": "DOM_SCRIPT",
+      "targetDomain": "localhost",
+      "targetUrl": "http://localhost:36367/analytics.js",
+      "timestamp": "2026-12-17T11:49:41.595Z"
+    }
+  ]
+}

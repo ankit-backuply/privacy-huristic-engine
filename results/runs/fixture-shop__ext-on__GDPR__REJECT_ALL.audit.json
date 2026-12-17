@@ -1,0 +1,353 @@
+{
+  "exportedAt": "2026-12-17T11:49:14.797Z",
+  "engine": "Privacy Heuristic Engine v1.0.0",
+  "stats": {
+    "total": 10,
+    "allowed": 3,
+    "blocked": 4,
+    "neutralized": 3,
+    "essential": 3,
+    "analytics": 4,
+    "tracker": 3
+  },
+  "metadata": {
+    "settings": {
+      "enabled": true,
+      "policy": {
+        "ccpaBlockThreshold": 45,
+        "consentState": "REJECT_ALL",
+        "gdprBlockThreshold": 30,
+        "mode": "GDPR",
+        "respectGpc": true
+      }
+    }
+  },
+  "entries": [
+    {
+      "actionTaken": "BLOCKED",
+      "category": "ANALYTICS",
+      "consentState": "BASELINE",
+      "gpcActive": false,
+      "id": "mxrhxzq3-t48vgo",
+      "isThirdParty": false,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "GDPR (BASELINE): Score 45 >= threshold 30 without consent",
+      "regulatoryMode": "GDPR",
+      "riskScore": 45,
+      "signals": [
+        {
+          "category": "PAYLOAD",
+          "evidence": "UUID detected: 550e8400-e29b-41d4-a716-446655440000",
+          "id": "URL_UUID_IDENTIFIER",
+          "weight": 20
+        },
+        {
+          "category": "STORAGE",
+          "evidence": "Cookie write \"_ga\" (persistent=true, sameSiteNone=false)",
+          "id": "STORAGE_THIRD_PARTY_COOKIE_WRITE",
+          "weight": 25
+        }
+      ],
+      "surface": "API_COOKIE",
+      "targetDomain": "127.0.0.1",
+      "targetUrl": "http://127.0.0.1:39267/shop",
+      "timestamp": "2026-12-17T11:49:13.371Z"
+    },
+    {
+      "actionTaken": "BLOCKED",
+      "category": "ANALYTICS",
+      "consentState": "BASELINE",
+      "gpcActive": false,
+      "id": "mxrhxzq4-d76f30",
+      "isThirdParty": false,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "GDPR (BASELINE): Score 40 >= threshold 30 without consent",
+      "regulatoryMode": "GDPR",
+      "riskScore": 40,
+      "signals": [
+        {
+          "category": "PAYLOAD",
+          "evidence": "UUID detected: 550e8400-e29b-41d4-a716-446655440000",
+          "id": "URL_UUID_IDENTIFIER",
+          "weight": 20
+        },
+        {
+          "category": "STORAGE",
+          "evidence": "Storage key \"visitor_uuid\" (idValue=true)",
+          "id": "STORAGE_UNPROMPTED_WEB_STORAGE",
+          "weight": 20
+        }
+      ],
+      "surface": "API_STORAGE",
+      "targetDomain": "127.0.0.1",
+      "targetUrl": "http://127.0.0.1:39267/shop",
+      "timestamp": "2026-12-17T11:49:13.372Z"
+    },
+    {
+      "actionTaken": "BLOCKED",
+      "category": "TRACKER",
+      "consentState": "BASELINE",
+      "gpcActive": false,
+      "id": "mxrhxzq4-n498di",
+      "isThirdParty": true,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "GDPR (BASELINE): Score 95 >= threshold 30 without consent",
+      "regulatoryMode": "GDPR",
+      "riskScore": 95,
+      "signals": [
+        {
+          "category": "DOM",
+          "evidence": "3P domain localhost",
+          "id": "DOM_THIRD_PARTY_ORIGIN",
+          "weight": 20
+        },
+        {
+          "category": "DOM",
+          "evidence": "Telemetry endpoint path: http://localhost:36367/collect?em=5d41402abc4b2a76b9719d911017c592&cid=550e8400-e29b-41d4-a716-446655440000",
+          "id": "DOM_PREFETCH_PING",
+          "weight": 15
+        },
+        {
+          "category": "PAYLOAD",
+          "evidence": "UUID detected: 550e8400-e29b-41d4-a716-446655440000",
+          "id": "URL_UUID_IDENTIFIER",
+          "weight": 20
+        },
+        {
+          "category": "PAYLOAD",
+          "evidence": "Keyed identity hash (32 hex chars)",
+          "id": "URL_HASHED_EMAIL",
+          "weight": 25
+        },
+        {
+          "category": "PAYLOAD",
+          "evidence": "3P POST telemetry exfiltration to localhost",
+          "id": "API_BEACON_OR_EXFIL_PAYLOAD",
+          "weight": 15
+        }
+      ],
+      "surface": "API_FETCH",
+      "targetDomain": "localhost",
+      "targetUrl": "http://localhost:36367/collect?em=5d41402abc4b2a76b9719d911017c592&cid=550e8400-e29b-41d4-a716-446655440000",
+      "timestamp": "2026-12-17T11:49:13.372Z"
+    },
+    {
+      "actionTaken": "BLOCKED",
+      "category": "TRACKER",
+      "consentState": "BASELINE",
+      "gpcActive": false,
+      "id": "mxrhxzq5-d2kad5",
+      "isThirdParty": true,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "GDPR (BASELINE): Score 65 >= threshold 30 without consent",
+      "regulatoryMode": "GDPR",
+      "riskScore": 65,
+      "signals": [
+        {
+          "category": "DOM",
+          "evidence": "3P domain localhost",
+          "id": "DOM_THIRD_PARTY_ORIGIN",
+          "weight": 20
+        },
+        {
+          "category": "DOM",
+          "evidence": "Telemetry endpoint path: http://localhost:36367/beacon?fbclid=IwAR1234567890",
+          "id": "DOM_PREFETCH_PING",
+          "weight": 15
+        },
+        {
+          "category": "PAYLOAD",
+          "evidence": "Param fbclid",
+          "id": "URL_CROSS_SITE_TRACKING_PARAMS",
+          "weight": 15
+        },
+        {
+          "category": "PAYLOAD",
+          "evidence": "3P sendBeacon to localhost",
+          "id": "API_BEACON_OR_EXFIL_PAYLOAD",
+          "weight": 15
+        }
+      ],
+      "surface": "API_BEACON",
+      "targetDomain": "localhost",
+      "targetUrl": "http://localhost:36367/beacon?fbclid=IwAR1234567890",
+      "timestamp": "2026-12-17T11:49:13.373Z"
+    },
+    {
+      "actionTaken": "ALLOWED",
+      "category": "ESSENTIAL",
+      "consentState": "REJECT_ALL",
+      "gpcActive": false,
+      "id": "mxrhxzqb-tvof30",
+      "isThirdParty": false,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "GDPR (REJECT_ALL): Essential resource (score 0 < 30)",
+      "regulatoryMode": "GDPR",
+      "riskScore": 0,
+      "signals": [],
+      "surface": "DOM_SCRIPT",
+      "targetDomain": "127.0.0.1",
+      "targetUrl": "http://127.0.0.1:39267/static/app.js",
+      "timestamp": "2026-12-17T11:49:13.379Z"
+    },
+    {
+      "actionTaken": "NEUTRALIZED",
+      "category": "ANALYTICS",
+      "consentState": "REJECT_ALL",
+      "gpcActive": false,
+      "id": "mxrhxzqb-7lwtb8",
+      "isThirdParty": true,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "GDPR (REJECT_ALL): Score 35 >= threshold 30 without consent",
+      "regulatoryMode": "GDPR",
+      "riskScore": 35,
+      "signals": [
+        {
+          "category": "DOM",
+          "evidence": "3P domain localhost",
+          "id": "DOM_THIRD_PARTY_ORIGIN",
+          "weight": 20
+        },
+        {
+          "category": "DOM",
+          "evidence": "<link rel=\"preconnect\"> to localhost",
+          "id": "DOM_PREFETCH_PING",
+          "weight": 15
+        }
+      ],
+      "surface": "DOM_LINK",
+      "targetDomain": "localhost",
+      "targetUrl": "http://localhost:36367/pre",
+      "timestamp": "2026-12-17T11:49:13.379Z"
+    },
+    {
+      "actionTaken": "ALLOWED",
+      "category": "ESSENTIAL",
+      "consentState": "REJECT_ALL",
+      "gpcActive": false,
+      "id": "mxrhxzqb-3vonkr",
+      "isThirdParty": false,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "GDPR (REJECT_ALL): Essential resource (score 0 < 30)",
+      "regulatoryMode": "GDPR",
+      "riskScore": 0,
+      "signals": [],
+      "surface": "DOM_IMG",
+      "targetDomain": "127.0.0.1",
+      "targetUrl": "http://127.0.0.1:39267/static/hero.gif",
+      "timestamp": "2026-12-17T11:49:13.379Z"
+    },
+    {
+      "actionTaken": "NEUTRALIZED",
+      "category": "TRACKER",
+      "consentState": "REJECT_ALL",
+      "gpcActive": false,
+      "id": "mxrhxzqb-qzh156",
+      "isThirdParty": true,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "GDPR (REJECT_ALL): Score 100 >= threshold 30 without consent",
+      "regulatoryMode": "GDPR",
+      "riskScore": 100,
+      "signals": [
+        {
+          "category": "DOM",
+          "evidence": "3P domain localhost",
+          "id": "DOM_THIRD_PARTY_ORIGIN",
+          "weight": 20
+        },
+        {
+          "category": "DOM",
+          "evidence": "img 1x1 hidden=false url=http://localhost:36367/pixel?uid=550e8400-e29b-41d4-a716-446655440000&utm_source=eval",
+          "id": "DOM_TRACKING_PIXEL",
+          "weight": 30
+        },
+        {
+          "category": "DOM",
+          "evidence": "Telemetry endpoint path: http://localhost:36367/pixel?uid=550e8400-e29b-41d4-a716-446655440000&utm_source=eval",
+          "id": "DOM_PREFETCH_PING",
+          "weight": 15
+        },
+        {
+          "category": "PAYLOAD",
+          "evidence": "UUID detected: 550e8400-e29b-41d4-a716-446655440000",
+          "id": "URL_UUID_IDENTIFIER",
+          "weight": 20
+        },
+        {
+          "category": "PAYLOAD",
+          "evidence": "Param utm_source",
+          "id": "URL_CROSS_SITE_TRACKING_PARAMS",
+          "weight": 15
+        }
+      ],
+      "surface": "DOM_IMG",
+      "targetDomain": "localhost",
+      "targetUrl": "http://localhost:36367/pixel?uid=550e8400-e29b-41d4-a716-446655440000&utm_source=eval",
+      "timestamp": "2026-12-17T11:49:13.379Z"
+    },
+    {
+      "actionTaken": "NEUTRALIZED",
+      "category": "ANALYTICS",
+      "consentState": "REJECT_ALL",
+      "gpcActive": false,
+      "id": "mxrhxzqb-i3iv6h",
+      "isThirdParty": true,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "GDPR (REJECT_ALL): Score 40 >= threshold 30 without consent",
+      "regulatoryMode": "GDPR",
+      "riskScore": 40,
+      "signals": [
+        {
+          "category": "DOM",
+          "evidence": "3P domain localhost",
+          "id": "DOM_THIRD_PARTY_ORIGIN",
+          "weight": 20
+        },
+        {
+          "category": "DOM",
+          "evidence": "Tag/tracker loader URL: http://localhost:36367/gtm.js?id=GTM-TEST123",
+          "id": "DOM_DYNAMIC_TAG_INJECTION",
+          "weight": 20
+        }
+      ],
+      "surface": "DOM_SCRIPT",
+      "targetDomain": "localhost",
+      "targetUrl": "http://localhost:36367/gtm.js?id=GTM-TEST123",
+      "timestamp": "2026-12-17T11:49:13.379Z"
+    },
+    {
+      "actionTaken": "ALLOWED",
+      "category": "ESSENTIAL",
+      "consentState": "REJECT_ALL",
+      "gpcActive": false,
+      "id": "mxrhxzqc-8gio4j",
+      "isThirdParty": false,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "GDPR (REJECT_ALL): Essential resource (score 20 < 30)",
+      "regulatoryMode": "GDPR",
+      "riskScore": 20,
+      "signals": [
+        {
+          "category": "DOM",
+          "evidence": "Dynamic inline loader pattern",
+          "id": "DOM_DYNAMIC_TAG_INJECTION",
+          "weight": 20
+        }
+      ],
+      "surface": "DOM_SCRIPT",
+      "targetDomain": "(inline)",
+      "targetUrl": "",
+      "timestamp": "2026-12-17T11:49:13.380Z"
+    }
+  ]
+}

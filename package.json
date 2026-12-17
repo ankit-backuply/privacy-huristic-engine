@@ -1,0 +1,34 @@
+{
+  "name": "privacy-heuristic-engine",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Automated Client-Side Privacy Compliance: Real-Time DOM-Mutation Heuristic Engine for Detecting and Blocking Unauthorized Third-Party Trackers Under GDPR and CCPA",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test dist/tests/*.test.js",
+    "test:unit": "npm run build && node --test dist/tests/*.test.js",
+    "evaluate": "npm run build && node dist/harness/evaluate.js",
+    "evaluate:smoke": "npm run build && node dist/harness/evaluate.js --smoke",
+    "fixture-server": "npm run build && node dist/harness/test_fixture_server.js"
+  },
+  "keywords": [
+    "privacy",
+    "gdpr",
+    "ccpa",
+    "tracker-blocking",
+    "heuristic-engine",
+    "manifest-v3",
+    "mutation-observer",
+    "playwright"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/chrome": "^0.0.287",
+    "@types/node": "^20.17.19",
+    "esbuild": "^0.24.2",
+    "playwright": "^1.49.1",
+    "typescript": "^5.7.3"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "description": "Evaluation target configuration for Module B (Playwright Harness). Replace or append live URLs alongside local deterministic fixtures.",
+  "modes": ["GDPR", "CCPA"],
+  "consentStates": ["BASELINE", "REJECT_ALL", "ACCEPT_ALL"],
+  "targets": [
+    {
+      "id": "fixture-shop",
+      "name": "E-Commerce Fixture (Pixels, Cookies, Fetch, Beacon, GTM)",
+      "url": "${FIRST_PARTY_ORIGIN}/shop",
+      "rejectSelector": "#cmp-reject",
+      "acceptSelector": "#cmp-accept",
+      "waitMs": 800
+    },
+    {
+      "id": "fixture-news",
+      "name": "News Portal Fixture (Hidden Iframe, Fingerprinting, XHR, Dynamic Script)",
+      "url": "${FIRST_PARTY_ORIGIN}/news",
+      "rejectSelector": "#cmp-reject",
+      "acceptSelector": "#cmp-accept",
+      "waitMs": 800
+    },
+    {
+      "id": "fixture-clean-app",
+      "name": "First-Party Clean App (Breakage / False Positive Control)",
+      "url": "${FIRST_PARTY_ORIGIN}/clean-app",
+      "rejectSelector": null,
+      "acceptSelector": null,
+      "waitMs": 600
+    }
+  ]
+}

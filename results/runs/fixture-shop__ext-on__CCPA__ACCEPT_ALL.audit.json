@@ -1,0 +1,359 @@
+{
+  "exportedAt": "2026-12-17T11:49:26.173Z",
+  "engine": "Privacy Heuristic Engine v1.0.0",
+  "stats": {
+    "total": 10,
+    "allowed": 10,
+    "blocked": 0,
+    "neutralized": 0,
+    "essential": 3,
+    "analytics": 4,
+    "tracker": 3
+  },
+  "metadata": {
+    "settings": {
+      "enabled": true,
+      "policy": {
+        "ccpaBlockThreshold": 45,
+        "consentState": "ACCEPT_ALL",
+        "gdprBlockThreshold": 30,
+        "mode": "CCPA",
+        "respectGpc": true
+      }
+    }
+  },
+  "entries": [
+    {
+      "actionTaken": "ALLOWED",
+      "category": "ESSENTIAL",
+      "consentState": "ACCEPT_ALL",
+      "gpcActive": false,
+      "id": "mxrhy8gx-abqkd8",
+      "isThirdParty": false,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "CCPA (ACCEPT_ALL): No opt-out or GPC signal active; baseline execution permitted",
+      "regulatoryMode": "CCPA",
+      "riskScore": 0,
+      "signals": [],
+      "surface": "DOM_SCRIPT",
+      "targetDomain": "127.0.0.1",
+      "targetUrl": "http://127.0.0.1:39267/static/app.js",
+      "timestamp": "2026-12-17T11:49:24.705Z"
+    },
+    {
+      "actionTaken": "ALLOWED",
+      "category": "ANALYTICS",
+      "consentState": "ACCEPT_ALL",
+      "gpcActive": false,
+      "id": "mxrhy8gy-q185cv",
+      "isThirdParty": true,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "CCPA (ACCEPT_ALL): No opt-out or GPC signal active; baseline execution permitted",
+      "regulatoryMode": "CCPA",
+      "riskScore": 35,
+      "signals": [
+        {
+          "category": "DOM",
+          "evidence": "3P domain localhost",
+          "id": "DOM_THIRD_PARTY_ORIGIN",
+          "weight": 20
+        },
+        {
+          "category": "DOM",
+          "evidence": "<link rel=\"preconnect\"> to localhost",
+          "id": "DOM_PREFETCH_PING",
+          "weight": 15
+        }
+      ],
+      "surface": "DOM_LINK",
+      "targetDomain": "localhost",
+      "targetUrl": "http://localhost:36367/pre",
+      "timestamp": "2026-12-17T11:49:24.706Z"
+    },
+    {
+      "actionTaken": "ALLOWED",
+      "category": "ESSENTIAL",
+      "consentState": "ACCEPT_ALL",
+      "gpcActive": false,
+      "id": "mxrhy8gy-eqjp19",
+      "isThirdParty": false,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "CCPA (ACCEPT_ALL): No opt-out or GPC signal active; baseline execution permitted",
+      "regulatoryMode": "CCPA",
+      "riskScore": 0,
+      "signals": [],
+      "surface": "DOM_IMG",
+      "targetDomain": "127.0.0.1",
+      "targetUrl": "http://127.0.0.1:39267/static/hero.gif",
+      "timestamp": "2026-12-17T11:49:24.706Z"
+    },
+    {
+      "actionTaken": "ALLOWED",
+      "category": "TRACKER",
+      "consentState": "ACCEPT_ALL",
+      "gpcActive": false,
+      "id": "mxrhy8gz-e7g8qs",
+      "isThirdParty": true,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "CCPA (ACCEPT_ALL): No opt-out or GPC signal active; baseline execution permitted",
+      "regulatoryMode": "CCPA",
+      "riskScore": 100,
+      "signals": [
+        {
+          "category": "DOM",
+          "evidence": "3P domain localhost",
+          "id": "DOM_THIRD_PARTY_ORIGIN",
+          "weight": 20
+        },
+        {
+          "category": "DOM",
+          "evidence": "img 1x1 hidden=false url=http://localhost:36367/pixel?uid=550e8400-e29b-41d4-a716-446655440000&utm_source=eval",
+          "id": "DOM_TRACKING_PIXEL",
+          "weight": 30
+        },
+        {
+          "category": "DOM",
+          "evidence": "Telemetry endpoint path: http://localhost:36367/pixel?uid=550e8400-e29b-41d4-a716-446655440000&utm_source=eval",
+          "id": "DOM_PREFETCH_PING",
+          "weight": 15
+        },
+        {
+          "category": "PAYLOAD",
+          "evidence": "UUID detected: 550e8400-e29b-41d4-a716-446655440000",
+          "id": "URL_UUID_IDENTIFIER",
+          "weight": 20
+        },
+        {
+          "category": "PAYLOAD",
+          "evidence": "Param utm_source",
+          "id": "URL_CROSS_SITE_TRACKING_PARAMS",
+          "weight": 15
+        }
+      ],
+      "surface": "DOM_IMG",
+      "targetDomain": "localhost",
+      "targetUrl": "http://localhost:36367/pixel?uid=550e8400-e29b-41d4-a716-446655440000&utm_source=eval",
+      "timestamp": "2026-12-17T11:49:24.707Z"
+    },
+    {
+      "actionTaken": "ALLOWED",
+      "category": "ANALYTICS",
+      "consentState": "ACCEPT_ALL",
+      "gpcActive": false,
+      "id": "mxrhy8gz-uayuvb",
+      "isThirdParty": true,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "CCPA (ACCEPT_ALL): No opt-out or GPC signal active; baseline execution permitted",
+      "regulatoryMode": "CCPA",
+      "riskScore": 40,
+      "signals": [
+        {
+          "category": "DOM",
+          "evidence": "3P domain localhost",
+          "id": "DOM_THIRD_PARTY_ORIGIN",
+          "weight": 20
+        },
+        {
+          "category": "DOM",
+          "evidence": "Tag/tracker loader URL: http://localhost:36367/gtm.js?id=GTM-TEST123",
+          "id": "DOM_DYNAMIC_TAG_INJECTION",
+          "weight": 20
+        }
+      ],
+      "surface": "DOM_SCRIPT",
+      "targetDomain": "localhost",
+      "targetUrl": "http://localhost:36367/gtm.js?id=GTM-TEST123",
+      "timestamp": "2026-12-17T11:49:24.707Z"
+    },
+    {
+      "actionTaken": "ALLOWED",
+      "category": "ESSENTIAL",
+      "consentState": "ACCEPT_ALL",
+      "gpcActive": false,
+      "id": "mxrhy8gz-chjpwe",
+      "isThirdParty": false,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "CCPA (ACCEPT_ALL): No opt-out or GPC signal active; baseline execution permitted",
+      "regulatoryMode": "CCPA",
+      "riskScore": 20,
+      "signals": [
+        {
+          "category": "DOM",
+          "evidence": "Dynamic inline loader pattern",
+          "id": "DOM_DYNAMIC_TAG_INJECTION",
+          "weight": 20
+        }
+      ],
+      "surface": "DOM_SCRIPT",
+      "targetDomain": "(inline)",
+      "targetUrl": "",
+      "timestamp": "2026-12-17T11:49:24.707Z"
+    },
+    {
+      "actionTaken": "ALLOWED",
+      "category": "ANALYTICS",
+      "consentState": "ACCEPT_ALL",
+      "gpcActive": false,
+      "id": "mxrhy8h1-9crjzw",
+      "isThirdParty": false,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "CCPA (ACCEPT_ALL): No opt-out or GPC signal active; baseline execution permitted",
+      "regulatoryMode": "CCPA",
+      "riskScore": 45,
+      "signals": [
+        {
+          "category": "PAYLOAD",
+          "evidence": "UUID detected: 550e8400-e29b-41d4-a716-446655440000",
+          "id": "URL_UUID_IDENTIFIER",
+          "weight": 20
+        },
+        {
+          "category": "STORAGE",
+          "evidence": "Cookie write \"_ga\" (persistent=true, sameSiteNone=false)",
+          "id": "STORAGE_THIRD_PARTY_COOKIE_WRITE",
+          "weight": 25
+        }
+      ],
+      "surface": "API_COOKIE",
+      "targetDomain": "127.0.0.1",
+      "targetUrl": "http://127.0.0.1:39267/shop",
+      "timestamp": "2026-12-17T11:49:24.709Z"
+    },
+    {
+      "actionTaken": "ALLOWED",
+      "category": "ANALYTICS",
+      "consentState": "ACCEPT_ALL",
+      "gpcActive": false,
+      "id": "mxrhy8h1-2b70di",
+      "isThirdParty": false,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "CCPA (ACCEPT_ALL): No opt-out or GPC signal active; baseline execution permitted",
+      "regulatoryMode": "CCPA",
+      "riskScore": 40,
+      "signals": [
+        {
+          "category": "PAYLOAD",
+          "evidence": "UUID detected: 550e8400-e29b-41d4-a716-446655440000",
+          "id": "URL_UUID_IDENTIFIER",
+          "weight": 20
+        },
+        {
+          "category": "STORAGE",
+          "evidence": "Storage key \"visitor_uuid\" (idValue=true)",
+          "id": "STORAGE_UNPROMPTED_WEB_STORAGE",
+          "weight": 20
+        }
+      ],
+      "surface": "API_STORAGE",
+      "targetDomain": "127.0.0.1",
+      "targetUrl": "http://127.0.0.1:39267/shop",
+      "timestamp": "2026-12-17T11:49:24.709Z"
+    },
+    {
+      "actionTaken": "ALLOWED",
+      "category": "TRACKER",
+      "consentState": "ACCEPT_ALL",
+      "gpcActive": false,
+      "id": "mxrhy8h2-ap8kxr",
+      "isThirdParty": true,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "CCPA (ACCEPT_ALL): No opt-out or GPC signal active; baseline execution permitted",
+      "regulatoryMode": "CCPA",
+      "riskScore": 100,
+      "signals": [
+        {
+          "category": "DOM",
+          "evidence": "3P domain localhost",
+          "id": "DOM_THIRD_PARTY_ORIGIN",
+          "weight": 20
+        },
+        {
+          "category": "DOM",
+          "evidence": "Telemetry endpoint path: http://localhost:36367/collect?em=5d41402abc4b2a76b9719d911017c592&cid=550e8400-e29b-41d4-a716-446655440000",
+          "id": "DOM_PREFETCH_PING",
+          "weight": 15
+        },
+        {
+          "category": "PAYLOAD",
+          "evidence": "UUID detected: 550e8400-e29b-41d4-a716-446655440000",
+          "id": "URL_UUID_IDENTIFIER",
+          "weight": 20
+        },
+        {
+          "category": "PAYLOAD",
+          "evidence": "Keyed identity hash (32 hex chars)",
+          "id": "URL_HASHED_EMAIL",
+          "weight": 25
+        },
+        {
+          "category": "PAYLOAD",
+          "evidence": "3P POST telemetry exfiltration to localhost",
+          "id": "API_BEACON_OR_EXFIL_PAYLOAD",
+          "weight": 15
+        },
+        {
+          "category": "STORAGE",
+          "evidence": "Stored ID \"550e8400-e29b-41d4-a7...\" echoed to localhost",
+          "id": "STORAGE_PERSISTENT_ID_READ_EXFIL",
+          "weight": 15
+        }
+      ],
+      "surface": "API_FETCH",
+      "targetDomain": "localhost",
+      "targetUrl": "http://localhost:36367/collect?em=5d41402abc4b2a76b9719d911017c592&cid=550e8400-e29b-41d4-a716-446655440000",
+      "timestamp": "2026-12-17T11:49:24.710Z"
+    },
+    {
+      "actionTaken": "ALLOWED",
+      "category": "TRACKER",
+      "consentState": "ACCEPT_ALL",
+      "gpcActive": false,
+      "id": "mxrhy8h3-mbfejn",
+      "isThirdParty": true,
+      "pageOrigin": "http://127.0.0.1:39267",
+      "pageUrl": "http://127.0.0.1:39267/shop",
+      "reason": "CCPA (ACCEPT_ALL): No opt-out or GPC signal active; baseline execution permitted",
+      "regulatoryMode": "CCPA",
+      "riskScore": 65,
+      "signals": [
+        {
+          "category": "DOM",
+          "evidence": "3P domain localhost",
+          "id": "DOM_THIRD_PARTY_ORIGIN",
+          "weight": 20
+        },
+        {
+          "category": "DOM",
+          "evidence": "Telemetry endpoint path: http://localhost:36367/beacon?fbclid=IwAR1234567890",
+          "id": "DOM_PREFETCH_PING",
+          "weight": 15
+        },
+        {
+          "category": "PAYLOAD",
+          "evidence": "Param fbclid",
+          "id": "URL_CROSS_SITE_TRACKING_PARAMS",
+          "weight": 15
+        },
+        {
+          "category": "PAYLOAD",
+          "evidence": "3P sendBeacon to localhost",
+          "id": "API_BEACON_OR_EXFIL_PAYLOAD",
+          "weight": 15
+        }
+      ],
+      "surface": "API_BEACON",
+      "targetDomain": "localhost",
+      "targetUrl": "http://localhost:36367/beacon?fbclid=IwAR1234567890",
+      "timestamp": "2026-12-17T11:49:24.711Z"
+    }
+  ]
+}
